@@ -161,7 +161,7 @@ fun AmphibianApp(
     ) {
 
         Text(
-            text = "♡ Amphibians App ♡",
+            text = "♡ Explore Amphibians ♡",
             fontSize = 27.sp,
             fontWeight = FontWeight.Bold,
             color = darkPink,
